@@ -71,3 +71,11 @@ Under the root directory, you'll find directories named by tool and library. The
 - Seems like there is no API or download access
 - This database contains a lot of well-curated information - it may only be possible to query through the web interface though
 - Depending on the eventual review interface, it may be possible to have links to this resource - it doesn't look like it's possible to include in an automated way though.
+
+### CIViC
+
+- [CIViC](https://civic.genome.wustl.edu/home) contains clinical interpretations of variants in cancer
+- There is both API and bulk download access
+- September 2017 release has been downloaded on ORCA at `/home/projects/hackseq17_3/annotation_sources/civic/`
+- The contents of the individual files are described in [#13](https://github.com/rdocking/fusebench/issues/13)
+- It looks like there ~85 annotated fusions
