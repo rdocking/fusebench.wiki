@@ -47,6 +47,7 @@ Selected tools include:
     - [TICdb](http://www.unav.es/genetica/TICdb/)
     - [COSMIC](http://cancer.sanger.ac.uk/cosmic)
     - [dbCRID](http://c1.accurascience.com/dbCRID/)
+        - Note - download links seem broken here
     - [ChiTars](http://chitars.bioinfo.cnio.es/)
     - [Archer's quiver DB](http://archerdx.com/software/quiver) - Note that this aggregates many of the above sources (but is not directly queryable)
 - Other annotation tools:
