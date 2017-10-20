@@ -22,13 +22,15 @@ A tool that is capable of:
 - Visualization
     - TBD
 
+**NOTE** that we will almost certainly not be able to tackle all aspects of this project during HackSeq 2017. 
+
 ### Implementation
 
 - Currently, this repository is set up as an R package. The initial idea was to implement most of the components principally in 'tidyverse'-style R, but this is not a hard requirement (it might not make sense for some parts)
 
 ### Initial Data Sets
 
+- Small test sets from Chimeraviz
 - Synthetic test set containing 9 known fusions (from FusionCatcher)
-- Re-called data from publicly available data sets with known positives
-- TBC - AML cell line RNA-Seq data
+- AML cell line RNA-Seq data (3x replicates from cell line data)
 
