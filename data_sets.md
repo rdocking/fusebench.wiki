@@ -89,3 +89,9 @@ Under the root directory, you'll find directories named by tool and library. The
     - "ChimerSeq module is designed to archive the fusion candidates from deep sequencing data."
 - These data files are available as MySQL and Excel-formatted dump files
 - These aren't downloaded to ORCA yet
+
+### TICdb
+
+- [TICdb](http://www.unav.es/genetica/TICdb/)
+- 1,374 annotated fusions, with annotations of the gene partners and actual fusion sequence, with links to Pubmed or Genbank
+- Not downloaded to ORCA yet
