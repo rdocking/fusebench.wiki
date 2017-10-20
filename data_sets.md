@@ -55,3 +55,12 @@ Under the root directory, you'll find directories named by tool and library. The
 - Located online at [DGV](http://dgv.tcag.ca/dgv/app/home)
 - Latest release of GRCh37 dataset is on ORCA at `/home/projects/hackseq17_3/annotation_sources/dgv/`
 - Contains 392,583 observations of 20 variables. These are mainly CNVs, insertions, and deletions though, so it seems it won't be as relevant here
+- [Issue #14](https://github.com/rdocking/fusebench/issues/14)
+
+### FusionCatcher Data Sources
+
+- [Fusioncatcher](https://github.com/ndaniel/fusioncatcher) includes a whole lot of annotation resources 
+- These are described in the [Fusioncatcher manual](https://github.com/ndaniel/fusioncatcher/blob/master/doc/manual.md#23---genomic-databases)
+- These mainly consist of just lists of Ensembl gene IDs
+- Downloaded on ORCA at `/home/projects/hackseq17_3/tools/fusioncatcher_install/fusioncatcher/data/human_v89/`
+- [Issue #21](https://github.com/rdocking/fusebench/issues/21)
