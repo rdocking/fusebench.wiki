@@ -102,3 +102,11 @@ Under the root directory, you'll find directories named by tool and library. The
 - 20,754 annotations for humans, downloaded from `http://chitars.bioinfo.cnio.es/downloads.html`
 - Downloaded to ORCA at: `/home/projects/hackseq17_3/annotation_sources/chitars/all_human_ChiTaRS_coord.csv`
 - Note that it looks like this data source hasn't been updated since late-2014
+
+### COSMIC
+
+- [Catalogue of Somatic Mutations in Cancer](http://cancer.sanger.ac.uk/cosmic)
+- [Cell Lines Project](http://cancer.sanger.ac.uk/cell_lines)
+- There is an API for querying COSMIC, and bulk downloads are available at [downloads](http://cancer.sanger.ac.uk/cosmic/download)
+- The downloads are via SFTP - `@rdocking` has credentials but hasn't downloaded things to ORCA yet
+- See also [#29](https://github.com/rdocking/fusebench/issues/29)
