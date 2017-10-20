@@ -95,3 +95,10 @@ Under the root directory, you'll find directories named by tool and library. The
 - [TICdb](http://www.unav.es/genetica/TICdb/)
 - 1,374 annotated fusions, with annotations of the gene partners and actual fusion sequence, with links to Pubmed or Genbank
 - Not downloaded to ORCA yet
+
+### ChiTaRS
+
+- [ChiTaRS](http://chitars.bioinfo.cnio.es/)
+- 20,754 annotations for humans, downloaded from `http://chitars.bioinfo.cnio.es/downloads.html`
+- Downloaded to ORCA at: `/home/projects/hackseq17_3/annotation_sources/chitars/all_human_ChiTaRS_coord.csv`
+- Note that it looks like this data source hasn't been updated since late-2014
