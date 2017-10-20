@@ -64,3 +64,10 @@ Under the root directory, you'll find directories named by tool and library. The
 - These mainly consist of just lists of Ensembl gene IDs
 - Downloaded on ORCA at `/home/projects/hackseq17_3/tools/fusioncatcher_install/fusioncatcher/data/human_v89/`
 - [Issue #21](https://github.com/rdocking/fusebench/issues/21)
+
+### Atlas of Genetics and Cytogenetics in Oncology and Haematology
+
+- [Atlas of Genetics and Cytogenetics in Oncology and Haematology](http://atlasgeneticsoncology.org/)
+- Seems like there is no API or download access
+- This database contains a lot of well-curated information - it may only be possible to query through the web interface though
+- Depending on the eventual review interface, it may be possible to have links to this resource - it doesn't look like it's possible to include in an automated way though.
