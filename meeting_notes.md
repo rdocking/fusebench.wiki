@@ -36,13 +36,18 @@
 
 - Deferred at present, depending on how things go elsewhere
 
-### Meeting Notes - 2017-10-20 - 4:00pm
+## Meeting Notes - 2017-10-20 - 4:00pm
+
+### Day 1 Progress
 
 - We met to discuss progress on Day 1, and potential actions to kick off Day 2
 - The main things we accomplished on Day 1 were:
     - Writing parsers to convert the input from a whole bunch of fusion callers to a common BEDPE file format.
     - We've got parsers now for seven different tools already merged, with a few more incoming
     - Reviewing available databases of online fusion databases, and determining which ones are suitable for downstream use
+
+### Next Steps
+
 - We also discussed the next steps of the project. Things that we're confident about at this point:
     - We should focus on a few of the annotation sources that have high-quality, comparable data sources, and convert them to BEDPE format as well, so we can more easily intersect them with the fusion calls
     - We should start generating some scripts for generating simple summary statistics for the existing fusion calls
