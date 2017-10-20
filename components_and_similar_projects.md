@@ -58,3 +58,7 @@ Selected tools include:
     - `chimeraviz` is able to import fusion results from 'nine different fusion-finder tools: deFuse, EricScript, InFusion, JAFFA, FusionCatcher, FusionMap, PRADA, SOAPfuse and STAR-FUSION'
     - These are imported as R S4 objects. There are then a selection of functions for visualizing and comparing events (from what I can tell the comparison is mostly done at the coordinate level) 
 - MAVIS - BCGSC unpublished tool along similar lines
+
+## Simulated Data Sets
+
+- [ICGC-TCGA DREAM Somatic Mutation Calling Challenge - RNA](https://www.synapse.org/#!Synapse:syn2813589/wiki/401435)
