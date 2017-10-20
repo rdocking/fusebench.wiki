@@ -1,6 +1,8 @@
 # Data Sets
 
-## Set 1. chimeraviz example data
+## Fusion Caller Output Files
+
+### Set 1. chimeraviz example data
 
 This dataset contains example fusion output from the [chimeraviz](https://bioconductor.org/packages/release/bioc/html/chimeraviz.html) BioConductor package.
 
@@ -18,7 +20,7 @@ Relevant files:
 - `soapfuse_833ke_final.Fusion.specific.for.genes` - SOAPFuse results
 - `star-fusion.fusion_candidates.final.abridged.txt` - STARfusion results
 
-## Set 2. FusionCatcher example data
+### Set 2. FusionCatcher example data
 
 This data set contains a small FASTQ subset of files, containing reads supporting the fusions described [on the fusioncatcher github page](https://github.com/ndaniel/fusioncatcher/tree/master/test).
 
@@ -31,7 +33,7 @@ Relevant files:
 - `reads_1.fq.gz` - Read 1 file
 - `reads_2.fq.gz` - Read 2 file
 
-## Set 3. AML Cell Line Data
+### Set 3. AML Cell Line Data
 
 This data set contains fusion results for three technical replicates from an AML cell line. 
 
@@ -39,4 +41,11 @@ Root directory: `/home/projects/hackseq17_3/datasets/aml_cell_line_examples/`
 
 Under the root directory, you'll find directories named by tool and library. There are results for fusioncatcher, defuse, ericscript, STAR-fusion (with Oncofuse annotations),and PAVfinder.  
 
+## Annotation Data Sources
 
+### Tumor Fusion Gene Data Portal
+
+- Located online at [PanCanFusV2](http://54.84.12.177/PanCanFusV2/)
+- Downloaded to ORCA at `/home/projects/hackseq17_3/annotation_sources/tumour_fusion_gene_data_portal/`
+- Contains 17,754 observations of 27 variables, in a format that is amenable to conversion to BEDPE
+- Annotations include recurrence in TCGA tumour types, as well as additional manual and automated curations
