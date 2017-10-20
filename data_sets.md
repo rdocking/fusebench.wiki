@@ -31,6 +31,12 @@ Relevant files:
 - `reads_1.fq.gz` - Read 1 file
 - `reads_2.fq.gz` - Read 2 file
 
+## Set 3. AML Cell Line Data
 
+This data set contains fusion results for three technical replicates from an AML cell line. 
+
+Root directory: `/home/projects/hackseq17_3/datasets/aml_cell_line_examples/`
+
+Under the root directory, you'll find directories named by tool and library. There are results for fusioncatcher, defuse, ericscript, STAR-fusion (with Oncofuse annotations),and PAVfinder.  
 
 
