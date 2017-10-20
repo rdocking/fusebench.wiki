@@ -1,8 +1,6 @@
-# Welcome to the fusebench wiki!
+# What We're Thinking of Building
 
-## What We're Thinking of Building
-
-### Features
+## Features
 
 A tool that is capable of:
 
@@ -22,14 +20,15 @@ A tool that is capable of:
 - Visualization
     - TBD
 
-**NOTE** that we will almost certainly not be able to tackle all aspects of this project during HackSeq 2017. 
+**NOTE** that we will almost certainly not be able to tackle all aspects of this project during HackSeq 2017. We'll meet at the outset of the project to refine the scope and pick stories to work on during the Hackathon.
 
-### Implementation
+## Implementation
 
 - Currently, this repository is set up as an R package. The initial idea was to implement most of the components principally in 'tidyverse'-style R, but this is not a hard requirement (it might not make sense for some parts)
 
-### Initial Data Sets
+## Initial Data Sets
 
+- See [data_sets](data_sets.md)
 - Small test sets from Chimeraviz
 - Synthetic test set containing 9 known fusions (from FusionCatcher)
 - AML cell line RNA-Seq data (3x replicates from cell line data)
