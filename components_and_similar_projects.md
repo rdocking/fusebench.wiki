@@ -43,6 +43,12 @@ Selected tools include:
     - [Tumor Fusion Gene Data Portal](http://54.84.12.177/PanCanFusV2/)
     - [Recount](https://www.biorxiv.org/content/early/2016/08/08/068478)
         - Note that this is actually an interface for downloading fusion junctions from many SRA studies
+    - [ChimerDB](http://203.255.191.229:8080/chimerdbv31/mindex.cdb)
+    - [TICdb](http://www.unav.es/genetica/TICdb/)
+    - [COSMIC](http://cancer.sanger.ac.uk/cosmic)
+    - [dbCRID](http://c1.accurascience.com/dbCRID/)
+    - [ChiTars](http://chitars.bioinfo.cnio.es/)
+    - [Archer's quiver DB](http://archerdx.com/software/quiver) - Note that this aggregates many of the above sources
 
 ## Aggregation
 
