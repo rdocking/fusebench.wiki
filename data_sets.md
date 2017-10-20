@@ -49,3 +49,9 @@ Under the root directory, you'll find directories named by tool and library. The
 - Downloaded to ORCA at `/home/projects/hackseq17_3/annotation_sources/tumour_fusion_gene_data_portal/`
 - Contains 17,754 observations of 27 variables, in a format that is amenable to conversion to BEDPE
 - Annotations include recurrence in TCGA tumour types, as well as additional manual and automated curations
+
+### Database of Genomic Variants
+
+- Located online at [DGV](http://dgv.tcag.ca/dgv/app/home)
+- Latest release of GRCh37 dataset is on ORCA at `/home/projects/hackseq17_3/annotation_sources/dgv/`
+- Contains 392,583 observations of 20 variables. These are mainly CNVs, insertions, and deletions though, so it seems it won't be as relevant here
