@@ -79,3 +79,13 @@ Under the root directory, you'll find directories named by tool and library. The
 - September 2017 release has been downloaded on ORCA at `/home/projects/hackseq17_3/annotation_sources/civic/`
 - The contents of the individual files are described in [#13](https://github.com/rdocking/fusebench/issues/13)
 - It looks like there ~85 annotated fusions
+
+### ChimerDB
+
+- [ChimerDB](http://203.255.191.229:8080/chimerdbv31/mindex.cdb)
+- Contains three kinds of data:
+    - "ChimerKB represents a knowledgebase including 1,066 fusion genes with manual curation that were compiled from public resources of fusion genes with experimental evidences."
+    - "ChimerPub includes 2,767 fusion genes obtained from text mining of PubMed abstracts."
+    - "ChimerSeq module is designed to archive the fusion candidates from deep sequencing data."
+- These data files are available as MySQL and Excel-formatted dump files
+- These aren't downloaded to ORCA yet

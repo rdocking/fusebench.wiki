@@ -48,7 +48,7 @@ Selected tools include:
     - [COSMIC](http://cancer.sanger.ac.uk/cosmic)
     - [dbCRID](http://c1.accurascience.com/dbCRID/)
     - [ChiTars](http://chitars.bioinfo.cnio.es/)
-    - [Archer's quiver DB](http://archerdx.com/software/quiver) - Note that this aggregates many of the above sources
+    - [Archer's quiver DB](http://archerdx.com/software/quiver) - Note that this aggregates many of the above sources (but is not directly queryable)
 
 ## Aggregation
 
