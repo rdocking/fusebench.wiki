@@ -56,3 +56,9 @@
     - What does the merge/intersect tool look like? Should this be in Python, in R, both?
     - Are we going to worry about both comparing calls from different callers, or calls from different replicates? (Most likely just calls from different callers)
 - I will submit some small issues for the obvious actionable things, and we'll reconvene tomorrow to flesh out the rest
+
+## Meetings Notes - 2017-10-21 - 9:00am
+
+- We met briefly to start Day 2, and discussed what next steps we'd like to take
+- My brief notes: we want to wrap up the process of writing importers/converters fairly soon, so we can move on to the next aspects of the project. Some of that will be QC (like the validator @hirak is working on), and exploratory analysis (like what @stef is working on). Next main tasks will be starting to merge/annotate results from different data sources. We thought we’d start by exploring using bedtools commands to start intersecting the various annotation data sources.
+- After lunch, we should start closing down the remaining 'convert formats' issues and move on to the next stage of the pipeline
