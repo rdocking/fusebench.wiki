@@ -27,15 +27,16 @@ A description of SOAPfuse's output can be found on the [SOAPfuse SourceForge Wik
 ### FusionMap
 A description of FusionMap's Output can be found on the [FusionMap Array Suite Wiki](http://www.arrayserver.com/wiki/index.php?title=Fusion_SE_report). No indexing information for the start and end coordinates is provided there. No score is specified, but a score could possibly be derived from count information provided in the output. For more information see the associated publication [here](https://www.ncbi.nlm.nih.gov/pubmed/21593131).
 
-### Defuse
+### deFuse
+A descriptioin of deFuse's output can be found on [deFuse Bitbucket](https://bitbucket.org/dranew/defuse). No indexing information for the start and end coordinates is provided there (assumed 0). No score is specified other than a splice_score.
 ### Infusion
 ### Jaffa
 ### STAR-Fusion
 A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there. No score is specified, but the `FFPM`(Fusions Found Per Million) score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
 
 ### Infusion
-### Prada
-
+### PRADA
+A description of PRADA's output can be found in the documentation here: [PRADA](http://bioinformatics.mdanderson.org/main/PRADA:Overview). No indexing information for the start and end coordinates is provided there (assumed 0). Multiple fusions with different breakpoints involving the same genes were present in some of the 'Junction' cells. In these cases data was reorganized such that each unique breakpoint for a set of genes occurred per line. Strand format was changed from -1 and +1 to "-" and "+". No score is specified other than a BitScore for homology.
 
 ## Assumptions and issues specific to database reports of gene fusions
 ### COSMIC
@@ -50,6 +51,9 @@ genomic co-ordinates.
 - Ended up being very slow because a vectorised approach wasn't discovered. 
 ### CIViC
 ### ChimerDB
+The ChimerDB, ChimerSeq, and ChimerPub data was downloaded at [ChimerDB](http://203.255.191.229:8080/chimerdbv31/mdownload.cdb). Information on fields from this download are similar, but not the same as the fields described for the GUI at [ChimerDB Help](http://203.255.191.229:8080/chimerdbv31/mhelp.cdb). No indexing information for the start and end coordinates is provided there (assumed 0). No score information was found in ChimerSeq. The score from ChimerPub relates to confidence in text-mined fused gene sentence sets. ChimerPub is missing most of the bedpe fields as it is mainly text-mining based annotation from PubMed.
+
+
 ### Pancreatic Cancer Action Network (PanCan)
 No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](https://bmsr.usc.edu/software/targetgene/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](https://bmsr.usc.edu/software/targetgene/). 
 
