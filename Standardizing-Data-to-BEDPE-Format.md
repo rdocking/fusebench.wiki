@@ -36,7 +36,19 @@ A description of FusionMap's Output can be found on the [FusionMap Array Suite W
 
 ## Assumptions and issues specific to database reports of gene fusions
 ### COSMIC
+
+Some issues: 
+
+Cosmic flat file conversion
+- No genomic co-ordinate information but about a third of the 80,000 had HGVS notation of the fusion
+- Implemented in R and ended up having to loop per row and query the Ensembl API to convert HGVS rna notation into
+genomic co-ordinates.
+- No versions of transcripts means a genomic co-ordinate per version was returned from the API, a quick look seems like the first returned is the most recent version, but haven't explicitly converted that. 
+- Ended up being very slow because a vectorised approach wasn't discovered. 
 ### CIViC
 ### ChimerDB
 ### Pancreatic Cancer Action Network (PanCan)
-No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](https://bmsr.usc.edu/software/targetgene/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](https://bmsr.usc.edu/software/targetgene/).
+No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](https://bmsr.usc.edu/software/targetgene/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](https://bmsr.usc.edu/software/targetgene/). 
+
+Some issues:
+- Data is tabular and formatted with carriage returns other than newlines, an issue for parsing downstream.
