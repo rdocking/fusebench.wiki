@@ -12,21 +12,21 @@ Given that certain fields mapping to BEDPE are either not consistently reported 
     - For each feature associated with the first or second encountered gene (such as `chrom1`/`chrom2` or  `strand1`/`strand2`), if a fusion-finding output file fails to specify *first* or *second* event, we will just assign the first reported genes to 1, and the second reported genes to 2.
 
 
-# Assumptions and issues specific to fusion detection tools
-## Fusioncatcher
-## EricScript
-## SOAPfuse
-## FusionMap
-## Defuse
-## Infusion
-## Jaffa
-## StarFusion
-## Infusion
-## Prada
+## Assumptions and issues specific to fusion detection tools
+### Fusioncatcher
+### EricScript
+### SOAPfuse
+### FusionMap
+### Defuse
+### Infusion
+### Jaffa
+### StarFusion
+### Infusion
+### Prada
 
 
-# Assumptions and issues specific to database reports of gene fusions
-## COSMIC
-## CIViC
-## ChimerDB
-## Pancreatic Cancer Action Network (PanCan)
+## Assumptions and issues specific to database reports of gene fusions
+### COSMIC
+### CIViC
+### ChimerDB
+### Pancreatic Cancer Action Network (PanCan)
