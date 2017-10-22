@@ -25,11 +25,14 @@ A description of EricScript's output can be found on the [EricScript Google Site
 A description of SOAPfuse's output can be found on the [SOAPfuse SourceForge Wiki](https://sourceforge.net/p/soapfuse/wiki/Output_Files/). No indexing information for the start and end coordinates is provided there. There is no score measure, yet read count information regarding spanning and junctions could possibly used in developing a score in the future. For more information see the [SOAPfuse Section](http://soap.genomics.org.cn/soapfuse.html) of the SOAP website.
 
 ### FusionMap
-A description of FusionMap's Output can be found on the [FusionMap Array Suite Wiki](http://www.arrayserver.com/wiki/index.php?title=Fusion_SE_report).  No indexing information for the start and end coordinates is provided there. No score is specified, but a score could possibly be derived from count information provided in the output. For more information see the associated publication [here](https://www.ncbi.nlm.nih.gov/pubmed/21593131).
+A description of FusionMap's Output can be found on the [FusionMap Array Suite Wiki](http://www.arrayserver.com/wiki/index.php?title=Fusion_SE_report). No indexing information for the start and end coordinates is provided there. No score is specified, but a score could possibly be derived from count information provided in the output. For more information see the associated publication [here](https://www.ncbi.nlm.nih.gov/pubmed/21593131).
+
 ### Defuse
 ### Infusion
 ### Jaffa
-### StarFusion
+### STAR-Fusion
+A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there. No score is specified, but the `FMMT` score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
+
 ### Infusion
 ### Prada
 
