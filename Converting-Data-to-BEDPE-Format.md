@@ -39,8 +39,8 @@ A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wi
 ### InFusion
 A description of InFusion's output can be found on the [InFusion Bitbucket Wiki](https://bitbucket.org/kokonech/infusion/wiki/User%20Manual#markdown-header-program-output). No indexing information for the start and end coordinates is explicitly stated there. No single score is provided, but a properly aligned pairs metric is included. For more information see the publication associated with InFusion [here](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0167417).
 
-### Prada
-
+### PRADA
+A PDF containing a description of PRADA's output can be found on the [PRADA webpage](http://bioinformatics.mdanderson.org/main/PRADA:Overview#Documentation). Indices appeared to be ordered at 0 atboth coordinates. No single score was provided. For more information see the publication associated with PRADA [here](https://www.ncbi.nlm.nih.gov/pubmed/24695405).
 
 ## Assumptions and issues specific to database reports of gene fusions
 ### COSMIC
