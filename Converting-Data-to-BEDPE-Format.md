@@ -58,7 +58,7 @@ genomic co-ordinates.
 Downloads for ChimerDB, ChimerSeq and ChimerPub were available on [ChimerDB](http://203.255.191.229:8080/chimerdbv31/mdownload.cdb). The fields for the downloaded files are similar, but not the same as the fields described for the GUI on the Help page. ChimerPub has a confidence score based on top text-mined gene fusion sentences. ChimerPub does not have many of the bedpe fields but rather annotation descriptors based on text-mining PubMed. 
 
 ### Pancreatic Cancer Action Network (PanCan)
-No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](https://bmsr.usc.edu/software/targetgene/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](https://bmsr.usc.edu/software/targetgene/). 
+No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](http://54.84.12.177/PanCanFusV2/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](http://54.84.12.177/PanCanFusV2/). 
 
 Some issues:
 - Data is tabular and formatted with carriage returns other than newlines, an issue for parsing downstream.
