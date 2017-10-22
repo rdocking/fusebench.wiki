@@ -27,13 +27,18 @@ A description of SOAPfuse's output can be found on the [SOAPfuse SourceForge Wik
 ### FusionMap
 A description of FusionMap's Output can be found on the [FusionMap Array Suite Wiki](http://www.arrayserver.com/wiki/index.php?title=Fusion_SE_report). No indexing information for the start and end coordinates is provided there. No score is specified, but a score could possibly be derived from count information provided in the output. For more information see the associated publication [here](https://www.ncbi.nlm.nih.gov/pubmed/21593131).
 
-### Defuse
-### Infusion
-### Jaffa
-### STAR-Fusion
-A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there. No score is specified, but the `FFPM`(Fusions Found Per Million) score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
+### deFuse
+A description of deFuse's output can be found on the [deFuse SourceForge Wiki](https://sourceforge.net/p/defuse/wiki/DeFuse_Version_0.6.1/#output). The indexing information is not explicitly stated, yet the format appears to be 0-based for start coordinates and 1-based for end coordinates. No singular score is provided, but several different P values are reported, so in the future these could either be combined or one value could be selected as a measure of confidence of the detection. For more information see deFuse's associated publication [here](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1001138).
 
-### Infusion
+### JAFFA
+A description of JAFFA's output can be found on the [JAFFA GitHub Wiki](https://github.com/Oshlack/JAFFA/wiki/OutputDescription). No indexing information for the start and end coordinates is provided there. There is no numerical score reported but the tool does report low, medium, and high confidence categories, which one could feasibly map to a set value using the standard for confidence reported by JAFFA's authors. For more information see the publication associated with JAFFA [here](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-015-0167-x).
+
+### STAR-Fusion
+A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there, but according to their [source code](https://github.com/STAR-Fusion/STAR-Fusion/blob/master/util/STAR-Fusion.predict) it appears to be 1-based, so that is how our parser treats the data. No score is specified, but the `FFPM`(Fusions Found Per Million) score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
+
+### InFusion
+A description of InFusion's output can be found on the [InFusion Bitbucket Wiki](https://bitbucket.org/kokonech/infusion/wiki/User%20Manual#markdown-header-program-output). No indexing information for the start and end coordinates is explicitly stated there. No single score is provided, but a properly aligned pairs metric is included. For more information see the publication associated with InFusion [here](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0167417).
+
 ### Prada
 
 
