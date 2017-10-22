@@ -62,3 +62,8 @@
 - We met briefly to start Day 2, and discussed what next steps we'd like to take
 - My brief notes: we want to wrap up the process of writing importers/converters fairly soon, so we can move on to the next aspects of the project. Some of that will be QC (like the validator @hirak is working on), and exploratory analysis (like what @stef is working on). Next main tasks will be starting to merge/annotate results from different data sources. We thought we’d start by exploring using bedtools commands to start intersecting the various annotation data sources.
 - After lunch, we should start closing down the remaining 'convert formats' issues and move on to the next stage of the pipeline
+
+## Meetings Notes - 2017-10-22 - 9:00am
+
+- We met briefly to start Day 3, and discussed merging strategies for the bedpe files, as well as to generate a matrix of 0's and 1's for whether a gene fusion was detected by each tool, and whether a gene fusion was annotated in each of the databases - these matrices will be used to generate upset plots for data visualization
+- Later in the afternoon, @rdocking created slides for the presentation at the end of the day, and there was some focus on wrapping up documentation
