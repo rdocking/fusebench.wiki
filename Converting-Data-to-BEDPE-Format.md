@@ -40,7 +40,7 @@ A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wi
 A description of InFusion's output can be found on the [InFusion Bitbucket Wiki](https://bitbucket.org/kokonech/infusion/wiki/User%20Manual#markdown-header-program-output). No indexing information for the start and end coordinates is explicitly stated there. No single score is provided, but a properly aligned pairs metric is included. For more information see the publication associated with InFusion [here](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0167417).
 
 ### PRADA
-A PDF containing a description of PRADA's output can be found on the [PRADA webpage](http://bioinformatics.mdanderson.org/main/PRADA:Overview#Documentation). Indices appeared to be ordered at 0 atboth coordinates. No single score was provided. For more information see the publication associated with PRADA [here](https://www.ncbi.nlm.nih.gov/pubmed/24695405).
+A PDF containing a description of PRADA's output can be found on the [PRADA webpage](http://bioinformatics.mdanderson.org/main/PRADA:Overview#Documentation). Indices appeared to be ordered at 0 at both coordinates. No single score was provided. For more information see the publication associated with PRADA [here](https://www.ncbi.nlm.nih.gov/pubmed/24695405). Multiple gene fusion events for the same gene pair are present in some 'Junction' cells. In these cases of unique gene fusions, new entries were created with separate coordinate information. 
 
 ## Assumptions and issues specific to database reports of gene fusions
 ### COSMIC
@@ -55,6 +55,8 @@ genomic co-ordinates.
 - Ended up being very slow because a vectorised approach wasn't discovered. 
 ### CIViC
 ### ChimerDB
+Downloads for ChimerDB, ChimerSeq and ChimerPub were available on [ChimerDB](http://203.255.191.229:8080/chimerdbv31/mdownload.cdb). The fields for the downloaded files are similar, but not the same as the fields described for the GUI on the Help page. ChimerPub has a confidence score based on top text-mined gene fusion sentences. ChimerPub does not have many of the bedpe fields but rather annotation descriptors based on text-mining PubMed. 
+
 ### Pancreatic Cancer Action Network (PanCan)
 No formal description of the database format was available on the [Tumor Fusion Gene Data Portal website](https://bmsr.usc.edu/software/targetgene/). However, there is some information on scoring used, and the centrality score, a measure of functional damage of a given gene fusion, was reported in our converted BEDPE `score` column. For more information on the centrality score see [TARGETgene software](https://bmsr.usc.edu/software/targetgene/) framework and the [Tumor Fusion Gene Data Portal help section](https://bmsr.usc.edu/software/targetgene/). 
 
