@@ -31,7 +31,7 @@ A description of FusionMap's Output can be found on the [FusionMap Array Suite W
 ### Infusion
 ### Jaffa
 ### STAR-Fusion
-A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there. No score is specified, but the `FMMT` score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
+A description of STAR-Fusion's output can be found on the [STAR-Fusion GitHub Wiki](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion). No indexing information for the start and end coordinates is provided there. No score is specified, but the `FFPM`(Fusions Found Per Million) score could be used as a significance/quality cutoff for found fusions. The format is tabular and newline terminated, and it may make sense to include it.
 
 ### Infusion
 ### Prada
