@@ -5,6 +5,7 @@ Notes from our discussions on the BEDPE format we're aiming for as a common repr
 In order to present paired-coordinate observations (such as gene fusions)in a standard way we choose the BEDPE format as described by [bedtools](http://bedtools.readthedocs.io/en/latest/content/general-usage.html).
 
 Given that certain fields mapping to BEDPE are either not consistently reported across formats, or may otherwise report data in a way that does not cleanly map into the BEDPE categories, we have defined some general grey areas / exceptions:
+
     - If a tool defines a score or quality-metric, that should be included as-is in the score field
     - If there is no 'score' defined, fill with '0' for 'missing'
     - Similarly, if there is an obvious 'name', use that. If not, either leave blank or fill with a simple fusion string: "GENE1-GENE2"
